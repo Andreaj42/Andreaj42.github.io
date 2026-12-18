@@ -19,6 +19,13 @@ I teach telecommunications courses at **INSA Lyon**, primarily to third-year eng
 
 ## Teaching Record
 
+### 2026–2027
+
+- **HOP — Hertzian and Optical Propagation (3A TC)** — 20 h  
+  12 h tutorials (TD), 8 h laboratory sessions (TP)
+
+**Total: 20h**
+
 ### 2025–2026
 
 - **HOP — Hertzian and Optical Propagation (3A TC)** — 20 h  
